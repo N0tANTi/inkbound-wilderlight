@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#08090c"><title>墨林 · INKBOUND</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="./style.css">
+<script type="importmap">{"imports":{"three":"./vendor/build/three.module.js"}}</script>
+</head>
+<body><main id="game">
+<canvas id="world" aria-label="墨林"></canvas>
+<div id="loading" class="sheet">
+ <div class="loading-mark">墨 林<em class="seal">影</em></div>
+ <progress max="1" value="0"></progress>
+</div>
+<section id="menu" hidden>
+ <h1 class="minimal-title">
+  <span>墨</span><span class="gap"></span><span>林</span><em class="seal" aria-hidden="true">影</em>
+ </h1>
+ <nav class="minimal-nav">
+  <button data-do="showcase" class="primary">观 影</button>
+  <button data-do="start" class="subtle">入 林</button>
+ </nav>
+</section>
+<div id="battle" hidden>
+ <button id="pause-game" data-do="pause" aria-label="暂停"></button>
+ <button id="progress" data-do="pause" aria-label="波次"><span id="waves"></span><span id="meter"><i></i></span><span id="percent"></span></button>
+ <button id="sound" data-do="sound" aria-label="声音">♫</button>
+ <div id="banner"></div>
+ <div id="keyboard-hint"><kbd>W A S D</kbd><span>移动</span></div>
+ <div id="pad" aria-label="移动"><i></i></div>
+ <button id="dash" data-do="dash" aria-label="闪避"><kbd>空格</kbd></button>
+ <div id="skills"></div>
+ <div id="detail" hidden></div>
+</div>
+<div id="cinema-card" aria-hidden="true">
+ <strong class="card-title"><span class="card-title-text"></span><em class="seal">影</em></strong>
+</div>
+<section id="overlay" class="sheet" hidden></section>
+</main>
+<script type="module" src="./app.js"></script></body></html>
